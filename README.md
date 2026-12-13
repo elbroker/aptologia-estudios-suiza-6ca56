@@ -1,4 +1,4 @@
-# Estudios de vivienda: Suiza (199 estudios abiertos de Aptología)
+# Estudios de vivienda: Suiza (200 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-suiza-6ca56/
 
@@ -124,6 +124,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler en Zürich (Suiza) por número de habitaciones: de CHF 2.710 (estudio o 1 habitación) a CHF 4.920 (4 o más habitaciones) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/precio-por-habitaciones-alquiler-zurich-suiza.html) | <https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-zurich-suiza> |
 | [Alquiler en Zürich (Suiza) por tamaño: el m² cuesta CHF 84 en menos de 40 m² y CHF 35 en 150 m² o más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/precio-por-tamano-alquiler-zurich-suiza.html) | <https://www.aptologia.com/estudios/precio-por-tamano-alquiler-zurich-suiza> |
 | [Alquiler en Zürich (Suiza) según el año de construcción: el m² va de CHF 42 (1960 a 1989) a CHF 53 (2010 o después) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/precio-por-antiguedad-alquiler-zurich-suiza.html) | <https://www.aptologia.com/estudios/precio-por-antiguedad-alquiler-zurich-suiza> |
+| [Alquiler en Zürich (Suiza) según el piso: el m² va de CHF 48 (pisos bajos (0 a 2)) a CHF 52 (pisos medios (3 a 7)) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/precio-por-piso-alquiler-zurich-suiza.html) | <https://www.aptologia.com/estudios/precio-por-piso-alquiler-zurich-suiza> |
 | [Alquiler en Zürich (Suiza): el m² cuesta CHF 46 cerca del centro de la oferta y CHF 42 de 5 a 10 km (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/precio-segun-distancia-al-centro-alquiler-zurich-suiza.html) | <https://www.aptologia.com/estudios/precio-segun-distancia-al-centro-alquiler-zurich-suiza> |
 | [Alquiler en Zürich (Suiza): la administración suma CHF 270 al mes, el 7,9 % del alquiler (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/costo-administracion-alquiler-zurich-suiza.html) | <https://www.aptologia.com/estudios/costo-administracion-alquiler-zurich-suiza> |
 | [Alquiler en Zürich (Suiza): precio mediano CHF 3.050 al mes y CHF 46 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/indice-precios-alquiler-zurich-suiza.html) | <https://www.aptologia.com/estudios/indice-precios-alquiler-zurich-suiza> |
