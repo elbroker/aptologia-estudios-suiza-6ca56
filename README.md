@@ -1,4 +1,4 @@
-# Estudios de vivienda: Suiza (265 estudios abiertos de Aptología)
+# Estudios de vivienda: Suiza (266 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-suiza-6ca56/
 
@@ -85,6 +85,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler en Bern (Suiza) vs Oeiras (Portugal): Bern (Suiza) es 1,5 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/comparar-alquiler-bern-ch-vs-oeiras-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-bern-ch-vs-oeiras-pt> |
 | [Alquiler en Bern (Suiza) vs Porto (Portugal): Bern (Suiza) es 2,0 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/comparar-alquiler-bern-ch-vs-porto-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-bern-ch-vs-porto-pt> |
 | [Alquiler en Bern (Suiza) vs Rouen (Francia): Bern (Suiza) es 4,1 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/comparar-alquiler-bern-ch-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-alquiler-bern-ch-vs-rouen-fr> |
+| [Alquiler en Bern (Suiza) vs Sintra (Portugal): Bern (Suiza) es 1,8 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/comparar-alquiler-bern-ch-vs-sintra-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-bern-ch-vs-sintra-pt> |
 | [Alquiler en Bern (Suiza) vs São Vicente (Portugal): Bern (Suiza) es 1,8 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/comparar-alquiler-bern-ch-vs-sao-vicente-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-bern-ch-vs-sao-vicente-pt> |
 | [Alquiler en Bern (Suiza): el m² cuesta CHF 33 cerca del centro de la oferta y CHF 30 de 2 a 5 km (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/precio-segun-distancia-al-centro-alquiler-bern-suiza.html) | <https://www.aptologia.com/estudios/precio-segun-distancia-al-centro-alquiler-bern-suiza> |
 | [Alquiler en Bern (Suiza): la administración suma CHF 320 al mes, el 11,4 % del alquiler (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-suiza-6ca56/costo-administracion-alquiler-bern-suiza.html) | <https://www.aptologia.com/estudios/costo-administracion-alquiler-bern-suiza> |
